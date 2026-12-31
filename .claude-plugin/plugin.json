@@ -1,0 +1,8 @@
+{
+  "name": "atelier-exemple",
+  "version": "1.0.0",
+  "description": "Les devis de l'atelier : préparer un devis client, puis relancer poliment le client qui n'a pas répondu.",
+  "author": {
+    "name": "Atelier Exemple"
+  }
+}
